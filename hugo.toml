@@ -1,4 +1,4 @@
-baseURL = '/'
+baseURL = 'https://ochafe.github.io/'
 locale = 'en-us'
 theme = 'ananke'
 show_date = false
