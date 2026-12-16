@@ -1,0 +1,8 @@
+baseURL = 'https://ochafe.github.io/'
+locale = 'en-us'
+theme = 'ananke'
+show_date = false
+show_single_date = false
+show_summary_date = false
+pluralizeListTitles = false
+title="Oriana Chafe"

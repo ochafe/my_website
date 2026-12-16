@@ -1,0 +1,20 @@
+# config/_default/menus.toml
+[[main]]
+name = "Home"
+pageRef = "/"
+weight = 10
+
+[[main]]
+name = "Research"
+pageRef = "/research.md"
+weight = 20
+
+[[main]]
+name = "Publications"
+pageRef = "/publication_list.md"
+weight = 20
+
+[[main]]
+name = "Datasets"
+pageRef = "/dataset_list.md"
+weight = 20
