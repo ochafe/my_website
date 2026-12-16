@@ -1,3 +1,4 @@
 [submodule "public"]
 	path = public
 	url = https://github.com/ochafe/ochafe.github.io.git
+	branch = main
