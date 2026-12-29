@@ -1,6 +1,6 @@
 +++
 date = '2026-12-14T12:03:21-08:00'
-draft = true
+draft = false
 title = 'Oriana Chafe'
 [params]
 featured_image = "/images/DSCN9850_2.jpg"
