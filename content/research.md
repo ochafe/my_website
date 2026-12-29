@@ -2,13 +2,14 @@
 title = "Research"
 draft = false
 
-omit_header_text = true
-featured_image = "/images/DSCN9850_2.jpg"
+
+featured_image = "/images/DSCN0856.jpg"
 +++
 
 ## FireWARP: Reconstructing historic fire progession
 
 {{< figure src="/images/biscuit_fire_weather.png">}} 
+<!--more-->
 {{< figure src="/images/firewarp.png">}} 
 
 ## Wildfire-initiated dead wood legacies

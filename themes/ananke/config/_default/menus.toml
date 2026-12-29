@@ -4,17 +4,18 @@ name = "Home"
 pageRef = "/"
 weight = 10
 
-[[main]]
-name = "Research"
-pageRef = "/research.md"
-weight = 20
 
 [[main]]
 name = "Publications"
-pageRef = "/publication_list.md"
-weight = 20
+pageRef = "/Publications.md"
+weight = 30
 
 [[main]]
 name = "Datasets"
-pageRef = "/dataset_list.md"
+pageRef = "/Datasets.md"
+weight = 40
+
+[[main]]
+name = "Research"
+pageRef = "/Research.md"
 weight = 20

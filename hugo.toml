@@ -6,3 +6,8 @@ show_single_date = false
 show_summary_date = false
 pluralizeListTitles = false
 title="Oriana Chafe"
+
+[params]
+  show_recent_posts = true
+  recent_posts_number = 3
+  mainSections = [""]

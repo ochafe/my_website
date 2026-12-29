@@ -2,8 +2,8 @@
 draft = false
 title = 'Publications'
 [params]
-featured_image = "/images/DSCN9850_2.jpg"
-omit_header_text = true
+featured_image = "/images/example_of_tundra_one_month_after_fire.JPG"
+
 +++
 
 **Chafe, O. E.**, & Fried, J. S. (2025). Wildfire-initiated dead wood legacies: Post-fire habitat and fuels trajectories in westside Pacific Northwest forests, USA. Forest Ecology and Management, 595. https://doi.org/10.1016/j.foreco.2025.123003

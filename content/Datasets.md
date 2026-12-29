@@ -1,17 +1,17 @@
 +++
 draft = false
 title = 'Datasets'
-[params]
-featured_image = "/images/DSCN9850_2.jpg"
 
-omit_header_text = true
+#summary = "This is a test."
+[params]
+featured_image = "/images/DSCN0532.jpg"
 +++
 
 
 **Chafe, O.**, Torn, M., & Breen, A. (2024). *Shrub Seedling Experiment: Environmental Conditions, Vegetation Composition, and Seedling Recruitment, Seward Peninsula, Alaska, 2018-2019.* Next Generation Ecosystems Experiment-Arctic, Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (US). https://doi.org/10.5440/1785119.
 
 Torn, M., **Chafe, O.**, Curtis, B., & Vaughn, L. (2024). *NGEE Arctic Tram: Periodic Soil CO2 and CH4 Flux Chamber Measurements across Polygonal Tundra, Utqiagvik (Barrow), Alaska, 2014-2017.* Next Generation Ecosystems Experiment-Arctic, Oak Ridge National Laboratory (ORNL), Oak Ridge, TN (US). https://doi.org/10.5440/1632335.
-
+<!--more-->
 Curtis, B., **Chafe, O.**, Peterson, J., & Torn, M. (2024). *NGEE Arctic Tram: Periodic Soil Moisture, Temperature, and Thaw Depth Measurements across Polygonal Tundra, Utqiagvik (Barrow), Alaska, 2014-2015.* Environmental System Science Data Infrastructure for a Virtual Ecosystem; Next-Generation Ecosystem Experiments (NGEE) Arctic. https://doi.org/10.5440/1482177.
 
 Curtis, B., Dengel, S., Moyes, A., Serbin, S., **Chafe, O.**, Lewin, K., ... & Torn, M. (2024). *NGEE Arctic Tram: Radiation and Environmental Measurements over Low-and High-Centered Polygon Vegetation Communities, Barrow, Alaska, 2014-2017.* Environmental System Science Data Infrastructure for a Virtual Ecosystem; Next-Generation Ecosystem Experiments (NGEE) Arctic. https://doi.org/10.5440/1410679.
