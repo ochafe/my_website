@@ -40,6 +40,5 @@ as well as deliver presentations that effectively communicate complex informatio
 for a wide variety of audiences.
 
 
-#{{< figure src="/images/DSCN0250.JPG" link="/Research/">}} 
 
 
