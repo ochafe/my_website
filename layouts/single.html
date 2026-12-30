@@ -16,7 +16,7 @@
     {{- $post_class = printf "page-%s" .ContentBaseName -}}
   {{- end -}}
 
-  <article class="{{ $post_class }} flex-l {{ if $needs_aside }}mw8{{ else }}mw7{{ end }} center ph3 flex-wrap justify-between">
+  <article class="{{ $post_class }} flex-l {{ if $needs_aside }}mw9{{ else }}mw8{{ end }} center ph3 flex-wrap justify-between">
     
     <div class="nested-copy-line-height lh-copy hyphenate {{ $.Param "post_content_classes"  | compare.Default "serif"}} f4 nested-links {{ $.Param "text_color" | compare.Default "mid-gray" }} {{ compare.Conditional (compare.Eq $.Site.Language.Direction "rtl") "pl4-l" "pr4-l" }} {{ if $needs_aside }}w-two-thirds-l{{ else }}w-100-l{{ end }}">
       {{- partials.Include "hook.html" (dict "hook" "content-before" "context" .) -}}

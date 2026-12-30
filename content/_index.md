@@ -11,7 +11,7 @@ featured_image = "/images/DSCN9850_2.jpg"
 
 *PhD Candidate, University of Oregon Soil Plant Atmosphere Research Lab*
 
-{{< figure src="/images/Ori_Chafe.JPG">}}
+{{< figure src="/images/Ori_Chafe.JPG" class="w-40 center">}}
 
 **Hi, I'm Ori!** 
 
@@ -26,19 +26,20 @@ I work to understand how plant communities respond to change and the way in
 which we can work with them to protect our communities. I bring an awareness of 
 the complexities of managing for fire on the landscape to my research and 
 aim to provide tools and information to support decision-making. I use USFS
-Forest Inventory and Analysis program data to conduct longterm analyses of fire effects 
+Forest Inventory and Analysis program data to conduct long-term analyses of fire effects 
 and forest post-fire trajectories, leveraging publicly-available data to address critical
 information needs through dataset compilation and fusion, reconciliation of 
 different experimental designs and nuanced statistical analyses.
 
 I am a fluent programmer who is confident scripting in R, Python, and SQL
-as well as using ArcPro for analyses. I possess strong quantitative analysis
+as well as using ArcGIS Pro for analyses. I possess strong quantitative analysis
 skills and am adept at science communication.
 Drawing from my experience as a visual artist and data scientist, 
 I pride myself in my ability to both create high quality figure and map products 
 as well as deliver presentations that effectively communicate complex information 
 for a wide variety of audiences.
 
-{{< figure src="/images/DSCN0250.JPG" link="/Research/">}} 
+
+#{{< figure src="/images/DSCN0250.JPG" link="/Research/">}} 
 
 
