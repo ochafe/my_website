@@ -11,4 +11,4 @@ title="Oriana Chafe"
   show_recent_posts = true
   recent_posts_number = 3
   mainSections = [""]
-  favicon = "favicon.ico"
+  favicon = "images\favicon-32x32.png"
