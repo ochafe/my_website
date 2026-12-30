@@ -12,3 +12,7 @@ title="Oriana Chafe"
   recent_posts_number = 3
   mainSections = [""]
   favicon = "images\favicon-32x32.png"
+  
+  
+  [markup.goldmark.renderer]
+  unsafe = true
