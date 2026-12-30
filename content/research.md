@@ -3,7 +3,7 @@ title = "Research"
 draft = false
 
 
-featured_image = "/images/DSCN0856.jpg"
+featured_image = "/images/DSCN0856.JPG"
 +++
 
 ## FireWARP: Reconstructing historic fire progession

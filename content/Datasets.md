@@ -4,7 +4,7 @@ title = 'Datasets'
 
 #summary = "This is a test."
 [params]
-featured_image = "/images/DSCN0532.jpg"
+featured_image = "/images/DSCN0532.JPG"
 +++
 
 
